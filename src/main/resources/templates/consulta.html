@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Consultas Pacientes - Petición 4</title>
+</head>
+<body>
+<h1>Consultas Pacientes - Doctores (Petición 4)</h1>
+
+<p>¿Hay pacientes sin doctores asignados?
+    <span th:text="${sinDoctores}"></span>
+</p>
+
+<p>¿Hay pacientes con más de un doctor?
+    <span th:text="${masDeUnDoctor}"></span>
+</p>
+
+<p>¿Ningún paciente tiene 3 o más doctores?
+    <span th:text="${ningunoMasDeTres}"></span>
+</p>
+
+</body>
+</html>
+

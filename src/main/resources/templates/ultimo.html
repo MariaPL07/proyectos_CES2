@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Doctor alfabéticamente último</title>
+</head>
+<body>
+<h1>Doctor alfabéticamente último</h1>
+
+<div th:if="${ultimoDoctor != null}">
+    <p><strong>Nombre:</strong> <span th:text="${ultimoDoctor.nombre}"></span></p>
+    <p><strong>Especialidad:</strong> <span th:text="${ultimoDoctor.especialidad}"></span></p>
+    <p><strong>Consultorio:</strong> <span th:text="${ultimoDoctor.consultorio}"></span></p>
+</div>
+
+<div th:if="${ultimoDoctor == null}">
+    <p>No hay doctores registrados.</p>
+</div>
+
+</body>
+</html>
+

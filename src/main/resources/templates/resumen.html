@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Estadísticas de Pacientes y Doctores</title>
+</head>
+<body>
+<h1>Estadísticas de Pacientes y Doctores</h1>
+
+<ul>
+    <li><strong>Total de pacientes:</strong> <span th:text="${totalPacientes}"></span></li>
+    <li><strong>Total de asignaciones paciente-doctor:</strong> <span th:text="${totalAsignaciones}"></span></li>
+    <li><strong>Total de doctores distintos:</strong> <span th:text="${totalDoctoresDistintos}"></span></li>
+
+    <li th:if="${pacienteMasAtendido != null}">
+        <strong>Paciente con más doctores:</strong>
+        <span th:text="${pacienteMasAtendido.nombre}"></span>
+        (<span th:text="${pacienteMasAtendido.doctores.size()}"></span> doctores)
+    </li>
+
+    <li th:if="${pacienteMenosAtendido != null}">
+        <strong>Paciente con menos doctores:</strong>
+        <span th:text="${pacienteMenosAtendido.nombre}"></span>
+        (<span th:text="${pacienteMenosAtendido.doctores.size()}"></span> doctores)
+    </li>
+</ul>
+
+</body>
+</html>
+
+

@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="es" xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Doctores</title>
+</head>
+<body>
+<h1>Lista de todos los Doctores</h1>
+
+<h2>Doctores asignados</h2>
+<ul>
+    <li th:each="doctor : ${doctores}">
+        <span th:text="${doctor.nombre}"></span>
+        - Especialidad: <span th:text="${doctor.especialidad}"></span>
+        - Consultorio: <span th:text="${doctor.consultorio}"></span>
+    </li>
+</ul>
+
+</body>
+</html>
+
